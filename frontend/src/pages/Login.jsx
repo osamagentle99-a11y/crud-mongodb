@@ -1,8 +1,7 @@
 import { useState, useEffect } from "react";
 import "./Auth.css";
 
-const BASE_URL = "https://crud-mongo-db-six.vercel.app"; // apne backend ka address yahan likhein
-
+const BASE_URL = "https://crud-mongodb-349l.onrender.com"; // apne backend ka address yahan likhein
 async function apiRequest(path, { method = "GET", body } = {}) {
   let res;
 
